@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Baddex.web</title>
+  <title>Diseño y Desarrollo Web | Baddex.web</title>
+  <link rel="icon" type="image/png" href="./logo.png">
   <style>
     :root {
       --bg: #09090b;
@@ -49,6 +50,9 @@
     }
 
     .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
       font-weight: 800;
       font-size: 1.25rem;
       letter-spacing: -0.02em;
@@ -56,7 +60,15 @@
       text-decoration: none;
     }
 
-    .logo span {
+    .logo img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .logo .accent {
       color: var(--accent);
     }
 
@@ -454,7 +466,10 @@
 <body>
 
   <header>
-    <a href="#" class="logo">Baddex<span>.web</span></a>
+    <a href="#" class="logo">
+      <img src="./logo.png" alt="Logo de Baddex.web">
+      <span>Baddex<span class="accent">.web</span></span>
+    </a>
     <nav>
       <a href="#planes">Planes</a>
       <a href="#proyectos">Proyectos</a>
